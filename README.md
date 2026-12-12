@@ -38,12 +38,6 @@ Aqui podes **escrever estilos novos**. Os melhores entram no KCU Estúdio, com o
 
 Os estilos aceites aparecem no Estúdio em **Dark › Estilos**, marcados «Comunidade» e com o teu nome. Antes de entrar, o Estúdio volta a verificar cada um.
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## ✨ Como é um estilo
 
 Um ficheiro JSON pequeno, só com texto. Exemplo ([`estilos/recorte-de-papel.json`](estilos/recorte-de-papel.json)):
@@ -62,12 +56,6 @@ Um ficheiro JSON pequeno, só com texto. Exemplo ([`estilos/recorte-de-papel.jso
 
 As regras de cada campo estão em [`formatos/estilo-video.schema.json`](formatos/estilo-video.schema.json).
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## 📨 Enviar um estilo
 
 | Forma | Para quem |
@@ -76,12 +64,6 @@ As regras de cada campo estão em [`formatos/estilo-video.schema.json`](formatos
 | Pull request com `estilos/o-teu-id.json` | Quem usa Git (assina com `git commit -s`) |
 
 Antes de enviar, lê o [CONTRIBUTING.md](CONTRIBUTING.md): diz o que aceitamos e o que acontece aos direitos do que envias.
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## 🛡️ Segurança
 
@@ -103,12 +85,6 @@ Corre sozinho em cada pull request (GitHub Actions) e eu reviso tudo à mão ant
 ## 🔒 O que fica fechado
 
 O código do KCU Estúdio, as skills e receitas dos estúdios pagos e os packs **não** estão aqui nem vão estar neste piloto.
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## ❓ Perguntas
 
@@ -133,12 +109,6 @@ Reviso até 5 contributos por semana, por ordem de chegada.
 
 </details>
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## 💬 Comunidade
 
 | | |
@@ -146,12 +116,6 @@ Reviso até 5 contributos por semana, por ordem de chegada.
 | 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
 | 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
 | ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## 📜 Licença
 
@@ -164,7 +128,6 @@ Reviso até 5 contributos por semana, por ordem de chegada.
 [![][voltar]](#readme-top)
 
 </div>
-
 
 [voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
