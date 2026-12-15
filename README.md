@@ -8,7 +8,7 @@
 
 [▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
 
-[![][licenca]](LICENSE) [![][commit]](https://github.com/KCUuLAB/kcu-estudio-comunidade/commits) [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
+[![][licenca]](LICENSE) [![][commit]](https://github.com/KCU-Estudio/kcu-estudio-comunidade/commits) [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
 
 </div>
 
@@ -139,4 +139,4 @@ Reviso até 5 contributos por semana, por ordem de chegada.
 [loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
 [loja-link]: https://whop.com/kcu-services/
 [licenca]: https://img.shields.io/badge/licença-MIT-E2B04A?style=flat-square&labelColor=black
-[commit]: https://img.shields.io/github/last-commit/KCUuLAB/kcu-estudio-comunidade?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
+[commit]: https://img.shields.io/github/last-commit/KCU-Estudio/kcu-estudio-comunidade?style=flat-square&labelColor=black&color=E2B04A&label=atualizado

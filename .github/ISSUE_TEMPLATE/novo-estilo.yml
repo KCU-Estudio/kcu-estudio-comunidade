@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Um estilo é **só texto**: descreve formas, cores, letras, movimento e luz. Nada de links, código ou nomes de marcas.
-        Lê o [CONTRIBUTING.md](https://github.com/KCUuLAB/kcu-estudio-comunidade/blob/main/CONTRIBUTING.md) antes de enviar.
+        Lê o [CONTRIBUTING.md](https://github.com/KCU-Estudio/kcu-estudio-comunidade/blob/main/CONTRIBUTING.md) antes de enviar.
   - type: input
     id: nome
     attributes:

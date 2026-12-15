@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/KCUuLAB/kcu-estudio-comunidade/formatos/estilo-video.schema.json",
+  "$id": "https://github.com/KCU-Estudio/kcu-estudio-comunidade/formatos/estilo-video.schema.json",
   "title": "Receita de estilo de vídeo do KCU Estúdio",
   "description": "Um estilo é só texto: diz ao Estúdio que aspeto o vídeo deve ter. Não tem código, links nem ficheiros.",
   "type": "object",
