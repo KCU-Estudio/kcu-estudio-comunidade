@@ -28,7 +28,7 @@
 
 > **Piloto de 6 semanas (9 dez 2026 – 20 jan 2027).** Abrimos uma parte pequena do KCU Estúdio à comunidade para ver se resulta. O resto da app continua fechado. Ver [PILOTO.md](PILOTO.md).
 >
-> *Community pilot: write video style recipes for KCU Estudio. Text only, with credit. (In Portuguese.)*
+> *Community pilot: write video style recipes for KCU Estúdio. Text only, with credit. (In Portuguese.)*
 
 ## 🧩 O que é
 
