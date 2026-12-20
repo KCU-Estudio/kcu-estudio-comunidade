@@ -1,46 +1,46 @@
 <div align="center"><a name="readme-top"></a>
 
-<img src=".github/capa.png" alt="KCU Estúdio Comunidade" width="100%">
+<img src=".github/capa-en.png" alt="KCU Estúdio Community" width="100%">
 
 # KCU Estúdio Comunidade
 
-**Cria estilos de vídeo para o KCU Estúdio, com crédito ao teu nome.**
+**Create video styles for KCU Estúdio, with credit to your name.**
 
-[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
+**English** · [Português (Portugal)](README.pt-PT.md)
+
+[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideas](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
 
 [![][licenca]](LICENSE) [![][commit]](https://github.com/KCU-Estudio/kcu-estudio-comunidade/commits) [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
 
 </div>
 
 <details>
-<summary><kbd>Índice</kbd></summary>
+<summary><kbd>Contents</kbd></summary>
 
-- [🧩 O que é](#-o-que-é)
-- [✨ Como é um estilo](#-como-é-um-estilo)
-- [📨 Enviar um estilo](#-enviar-um-estilo)
-- [🛡️ Segurança](#-segurança)
-- [🔒 O que fica fechado](#-o-que-fica-fechado)
-- [❓ Perguntas](#-perguntas)
-- [💬 Comunidade](#-comunidade)
-- [📜 Licença](#-licença)
+- [🧩 What it is](#-what-it-is)
+- [✨ What a style looks like](#-what-a-style-looks-like)
+- [📨 Submit a style](#-submit-a-style)
+- [🛡️ Security](#️-security)
+- [🔒 What stays closed](#-what-stays-closed)
+- [❓ Questions](#-questions)
+- [💬 Community](#-community)
+- [📜 Licence](#-licence)
 
 </details>
 
-> **Piloto de 6 semanas (9 dez 2026 – 20 jan 2027).** Abrimos uma parte pequena do KCU Estúdio à comunidade para ver se resulta. O resto da app continua fechado. Ver [PILOTO.md](PILOTO.md).
->
-> *Community pilot: write video style recipes for KCU Estúdio. Text only, with credit. (In Portuguese.)*
+> **6-week pilot (9 Dec 2026 – 20 Jan 2027).** We are opening a small part of KCU Estúdio to the community to see if it works. The rest of the app stays closed. See [PILOTO.md](PILOTO.md).
 
-## 🧩 O que é
+## 🧩 What it is
 
-O KCU Estúdio faz vídeos com IA. Cada vídeo segue um **estilo**: uma receita em texto que diz que aspeto deve ter (formas, cores, letras, movimento, luz).
+KCU Estúdio makes videos with AI. Each video follows a **style**: a text recipe that says what it should look like (shapes, colours, lettering, movement, light).
 
-Aqui podes **escrever estilos novos**. Os melhores entram no KCU Estúdio, com o teu nome nos créditos.
+Here you can **write new styles**. The best ones go into KCU Estúdio, with your name in the credits.
 
-Os estilos aceites aparecem no Estúdio em **Dark › Estilos**, marcados «Comunidade» e com o teu nome. Antes de entrar, o Estúdio volta a verificar cada um.
+Accepted styles appear in the Studio under **Dark › Estilos** (Styles), marked «Comunidade» (Community) and with your name. Before one goes in, the Studio checks each one again.
 
-## ✨ Como é um estilo
+## ✨ What a style looks like
 
-Um ficheiro JSON pequeno, só com texto. Exemplo ([`estilos/recorte-de-papel.json`](estilos/recorte-de-papel.json)):
+A small JSON file, with text only. Example ([`estilos/recorte-de-papel.json`](estilos/recorte-de-papel.json)):
 
 ```json
 {
@@ -54,28 +54,28 @@ Um ficheiro JSON pequeno, só com texto. Exemplo ([`estilos/recorte-de-papel.jso
 }
 ```
 
-As regras de cada campo estão em [`formatos/estilo-video.schema.json`](formatos/estilo-video.schema.json).
+The rules for each field are in [`formatos/estilo-video.schema.json`](formatos/estilo-video.schema.json).
 
-## 📨 Enviar um estilo
+## 📨 Submit a style
 
-| Forma | Para quem |
+| Way | Who it is for |
 |---|---|
-| **[Formulário «Novo estilo de vídeo»](../../issues/new?template=novo-estilo.yml)** | Toda a gente, sem saber Git |
-| No próprio Estúdio, em «Partilhar com a comunidade» | Quem já usa o KCU Estúdio: vão só as opções, nunca a tua marca nem os vídeos |
-| Pull request com `estilos/o-teu-id.json` | Quem usa Git (assina com `git commit -s`) |
+| **[The «Novo estilo de vídeo» (New video style) form](../../issues/new?template=novo-estilo.yml)** | Everyone, no Git needed |
+| In the Studio itself, under «Partilhar com a comunidade» (Share with the community) | People who already use KCU Estúdio: only the options go, never your brand or your videos |
+| Pull request with `estilos/o-teu-id.json` | People who use Git (sign with `git commit -s`) |
 
-Antes de enviar, lê o [CONTRIBUTING.md](CONTRIBUTING.md): diz o que aceitamos e o que acontece aos direitos do que envias.
+Before you submit, read [CONTRIBUTING.md](CONTRIBUTING.md): it says what we accept and what happens to the rights to what you send.
 
-## 🛡️ Segurança
+## 🛡️ Security
 
-Os estilos vão parar a um modelo de IA, por isso o [validador](ferramentas/validar.py) recusa automaticamente:
+Styles end up in an AI model, so the [validator](ferramentas/validar.py) automatically rejects:
 
-- links e endereços;
-- código, HTML e comandos;
-- frases que tentam dar ordens à IA;
-- campos a mais, textos muito curtos ou muito longos.
+- links and addresses;
+- code, HTML and commands;
+- sentences that try to give orders to the AI;
+- extra fields, texts that are too short or too long.
 
-Corre sozinho em cada pull request (GitHub Actions) e eu reviso tudo à mão antes de aceitar.
+It runs by itself on every pull request (GitHub Actions) and I review everything by hand before accepting.
 
 <div align="right">
 
@@ -83,46 +83,46 @@ Corre sozinho em cada pull request (GitHub Actions) e eu reviso tudo à mão ant
 
 </div>
 
-## 🔒 O que fica fechado
+## 🔒 What stays closed
 
-O código do KCU Estúdio, as skills e receitas dos estúdios pagos e os packs **não** estão aqui nem vão estar neste piloto.
+The KCU Estúdio code, the skills and recipes of the paid studios and the packs are **not** here and will not be in this pilot.
 
-## ❓ Perguntas
+## ❓ Questions
 
 <details>
-<summary><b>Recebo alguma coisa por contribuir?</b></summary>
+<summary><b>Do I get anything for contributing?</b></summary>
 
-Crédito: o teu nome de utilizador fica nos [créditos](CREDITOS.md) e na ficha do estilo. Não há pagamento.
+Credit: your username goes in the [credits](CREDITOS.md) and on the style's page. There is no payment.
 
 </details>
 
 <details>
-<summary><b>Posso usar o meu estilo noutros sítios?</b></summary>
+<summary><b>Can I use my style somewhere else?</b></summary>
 
-Sim. O texto continua a ser teu e fica publicado sob MIT.
+Yes. The text stays yours and is published under MIT.
 
 </details>
 
 <details>
-<summary><b>Quanto tempo demora a resposta?</b></summary>
+<summary><b>How long does a reply take?</b></summary>
 
-Reviso até 5 contributos por semana, por ordem de chegada.
+I review up to 5 contributions per week, in order of arrival.
 
 </details>
 
-## 💬 Comunidade
+## 💬 Community
 
 | | |
 |---|---|
-| 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
-| 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
-| ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
+| 💬 **[KCU Estúdio Discord](https://discord.gg/PB48nVT9Ze)** | Chat, ask questions and get private help by ticket. |
+| 💡 **[Ideas on GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Suggest improvements: the good ones go in, with your name. |
+| ▶️ **[KCU Lab on YouTube](https://www.youtube.com/@KCUuLab)** | Full videos, from start to finish, with no cuts. |
 
-## 📜 Licença
+## 📜 Licence
 
-[MIT](LICENSE): podes usar, alterar e partilhar tudo, também para fins comerciais, mantendo o aviso de autoria.
+[MIT](LICENSE): you can use, change and share everything, also for commercial purposes, as long as you keep the authorship notice.
 
-**Marca e imagens:** o nome KCU, os logótipos e as imagens são do KCU Lab, com todos os direitos reservados. Ver [MARCA.md](MARCA.md).
+**Brand and images:** the KCU name, the logos and the images belong to KCU Lab, all rights reserved. See [MARCA.md](MARCA.md).
 
 <div align="right">
 
@@ -131,7 +131,7 @@ Reviso até 5 contributos por semana, por ordem de chegada.
 </div>
 
 [voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
-[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [discord-link]: https://discord.gg/PB48nVT9Ze
 [instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
 [instagram-link]: https://www.instagram.com/kcuu.lab/
@@ -139,5 +139,5 @@ Reviso até 5 contributos por semana, por ordem de chegada.
 [youtube-link]: https://www.youtube.com/@KCUuLab
 [loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
 [loja-link]: https://whop.com/kcu-services/
-[licenca]: https://img.shields.io/badge/licença-MIT-E2B04A?style=flat-square&labelColor=black
-[commit]: https://img.shields.io/github/last-commit/KCU-Estudio/kcu-estudio-comunidade?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
+[licenca]: https://img.shields.io/badge/licence-MIT-E2B04A?style=flat-square&labelColor=black
+[commit]: https://img.shields.io/github/last-commit/KCU-Estudio/kcu-estudio-comunidade?style=flat-square&labelColor=black&color=E2B04A&label=updated
