@@ -16,9 +16,11 @@ Se a comunidade quer mesmo criar estilos para o KCU Estúdio, e se isso compensa
 
 ## O que medimos (atualizado ao fim de cada semana)
 
+Contam as issues e os pull requests deste repositório. **Estado:** a decorrer. As semanas em branco ainda não acabaram.
+
 | Semana | Recebidos | Aceites | Horas de revisão |
 |---|---|---|---|
-| 1 (9–15 dez) | | | |
+| 1 (9–15 dez) | 0 | 0 | 0 |
 | 2 (16–22 dez) | | | |
 | 3 (23–29 dez) | | | |
 | 4 (30 dez–5 jan) | | | |
