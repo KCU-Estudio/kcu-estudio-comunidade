@@ -61,6 +61,7 @@ As regras de cada campo estão em [`formatos/estilo-video.schema.json`](formatos
 | Forma | Para quem |
 |---|---|
 | **[Formulário «Novo estilo de vídeo»](../../issues/new?template=novo-estilo.yml)** | Toda a gente, sem saber Git |
+| No próprio Estúdio, em «Partilhar com a comunidade» | Quem já usa o KCU Estúdio: vão só as opções, nunca a tua marca nem os vídeos |
 | Pull request com `estilos/o-teu-id.json` | Quem usa Git (assina com `git commit -s`) |
 
 Antes de enviar, lê o [CONTRIBUTING.md](CONTRIBUTING.md): diz o que aceitamos e o que acontece aos direitos do que envias.
